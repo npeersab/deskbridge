@@ -1,0 +1,90 @@
+name: Bug report
+description: Report a reproducible problem with DeskBridge
+title: "[Bug]: "
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug. Please search existing issues first.
+        **Do not report security vulnerabilities here** — see SECURITY.md instead.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: A clear and concise description of the bug.
+      placeholder: The touchpad stops sending movement after I switch tabs...
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: How can we reproduce the problem?
+      placeholder: |
+        1. Pair with a Windows 11 laptop
+        2. Open the Keyboard tab
+        3. Press Ctrl + Alt + Delete
+        4. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behaviour
+    validations:
+      required: true
+
+  - type: input
+    id: app-version
+    attributes:
+      label: DeskBridge version
+      description: Shown in the app or the release tag.
+      placeholder: 1.0.0
+    validations:
+      required: true
+
+  - type: input
+    id: android
+    attributes:
+      label: Android version and device
+      placeholder: Android 15, Pixel 8
+    validations:
+      required: true
+
+  - type: input
+    id: host
+    attributes:
+      label: Host computer and OS
+      placeholder: Windows 11 desktop, Intel AX211 Bluetooth
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Paste relevant `adb logcat` output. Remove personal information first.
+      render: shell
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched existing issues and this is not a duplicate.
+          required: true
+        - label: I am using a physical Android 9+ device (not an emulator).
+          required: true
+        - label: I have read the privacy policy and removed personal data from logs.
+          required: true

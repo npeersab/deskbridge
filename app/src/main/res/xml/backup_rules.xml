@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+   Auto-backup rules for Android 11 (API 30) and lower.
+   DeskBridge stores macros in Room and preferences in DataStore, so both are
+   included. No credentials or keystores are stored by the app.
+-->
+<full-backup-content>
+    <include domain="database" path="." />
+    <include domain="file" path="datastore/" />
+</full-backup-content>

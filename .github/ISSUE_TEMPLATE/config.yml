@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and ideas
+    url: https://github.com/npeersab/deskbridge/discussions
+    about: Ask a question or discuss an idea with the community.
+  - name: Security report
+    url: https://github.com/npeersab/deskbridge/security/advisories/new
+    about: Report a vulnerability privately. Do not open a public issue.
+  - name: Contributing guide
+    url: https://github.com/npeersab/deskbridge/blob/main/CONTRIBUTING.md
+    about: Read how to set up the project and submit a pull request.

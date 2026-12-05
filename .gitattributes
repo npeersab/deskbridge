@@ -1,0 +1,24 @@
+# Normalise line endings across platforms.
+* text=auto eol=lf
+
+# Android / Gradle binary files
+*.jar binary
+*.apk binary
+*.aab binary
+*.jks binary
+*.keystore binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.ttf binary
+*.otf binary
+
+# Windows scripts
+*.bat text eol=crlf
+*.cmd text eol=crlf
+gradlew text eol=lf
+
+# Keep generated and vendored files out of diffs where possible
+*.min.js linguist-generated=true
+*.lock linguist-generated=true
