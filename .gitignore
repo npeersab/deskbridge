@@ -36,3 +36,6 @@ keystore.properties
 
 # Logs
 *.log
+
+# Local tooling
+.playwright-mcp/
