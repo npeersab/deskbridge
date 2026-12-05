@@ -43,7 +43,7 @@ jobs:
             "build-tools;36.0.0"
 
       - name: Set up Gradle
-        uses: gradle/actions/setup-gradle@v4
+        uses: gradle/actions/setup-gradle@v6
 
       - name: Run Android lint
         run: ./gradlew lintDebug --stacktrace
